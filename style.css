@@ -1,0 +1,45 @@
+h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0cap;
+}
+
+div {
+    text-align: center;
+}
+
+p {
+    line-height: 1.4;
+    text-align: center;
+}
+
+body {
+    background-image: url("bgc2.webp");background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+}
+
+.HL1 {
+    color: red;
+    background-color: black;
+}
+
+#HL2 {
+    color: blue;
+    background-color: black;
+}
+
+#HL3 {
+    color: blueviolet;
+    background-color: black;
+}
+
+.Divsample {
+    background-color: rgb(0, 0, 0);
+}
+
+.company-name {
+    background-color: rgb(224, 240, 0);
+}
